@@ -2,7 +2,7 @@
 > This is where all project related design information will reside.
 
 ## Wireframe Design
-![ch2-weather-app-design]https://user-images.githubusercontent.com/55893947/99881990-33b8f380-2beb-11eb-856f-d48a6b6948ea.png
+![local weather wireframe](https://user-images.githubusercontent.com/55893947/99881990-33b8f380-2beb-11eb-856f-d48a6b6948ea.png)
 
 ## Mock ups & Prototype
 ### Home Screen
