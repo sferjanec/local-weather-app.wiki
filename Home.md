@@ -2,7 +2,7 @@
 > This is where all project related design information will reside.
 
 ## Wireframe Design
-https://github.com/sferjanec/local-weather-app/issues/9
+https://user-images.githubusercontent.com/55893947/99881990-33b8f380-2beb-11eb-856f-d48a6b6948ea.png
 
 ## Mock ups & Prototype
 ### Home Screen
